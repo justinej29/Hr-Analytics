@@ -8,7 +8,6 @@ The dashboard helps users explore workforce information and identify patterns th
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Images/dashboard-preview.png)
 
 ## Key Performance Indicators (KPIs)
 
